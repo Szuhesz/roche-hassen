@@ -3,4 +3,4 @@ I exaggerate, she always sounds kind, and means well. But, that is the gist of i
 
 I really enjoyed those games. One of the things I would beat Rowe in, or at least have more of an equal footing. Then I noticed something strange. Every time I wrote something down, I would remember it better! Specifically when compared to things I just read. Strange thing that.
 
-Then this year, I recalled something Mr Hans said back in second year. Journals being a thing and all. A place where people write their thoughts and experiences down. What a joke. Or so I thought, I still do with all fairness. Ever since                          since Rowe went off to be a Cadet. The idea to talk to myself. I think I'm turning into one of those freaks.
+Then this year, I recalled something Mr Hans said back in second year. Journals being a thing and all. A place where people write their thoughts and experiences down. What a joke. Or so I thought, I still do with all fairness. Ever since Rowe went off to be a Cadet. The idea to talk to myself. I think I'm turning into one of those freaks.
