@@ -8,7 +8,7 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "Roche's Journal",
+    pageTitle: "Roche Hassen",
     pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,
