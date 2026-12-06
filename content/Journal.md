@@ -1,3 +1,4 @@
+***
 # Freak
 ## 14th of Ziehen, 777
 Mom taught us how to write years before school. We would practice in the mornings, sift through various depictions of plants and try memorize their scientific names. Then write them out in cursive for a whole page. THE WHOLE PAGE! Just their name, repeatedly. Once we got the hang of the letters, we would move onto writing properties and physical features. What they are used for. Mostly their medicinal applications. Guess that was her way of getting two little helpers for herself. Can't really call for a hammer or chisel when one works with plants, can you? Anyways, she emphasized how important the act of writing is. *"That is what the inners do! You better practice if you wish to be one!"*
@@ -6,4 +7,11 @@ I exaggerate, she is always kind. But, that is the gist of it. Once we learned e
 
 I really enjoyed those games. One of the things I would beat Rowe in, or at least have more of an equal footing. Then I noticed something strange. Every time I wrote something down, I would remember it better! Specifically when compared to things I just read. Strange thing that.
 
-Then this year, I recalled something Mr Hans said back in second year. Journals being a thing and all. A place where people write their thoughts and experiences down. What a joke. Or so I thought, I still do with all fairness. Yet, ever since Rowe went off to be a Cadet, the idea to talk to myself became more and more tempting. I think I'm turning into one of those freaks.
+Then this year, I recalled something Mr. Mencher said back in second year. Journals being a thing and all. A place where people write their thoughts and experiences down. What a joke. Or so I thought, I still do with all fairness. Yet, ever since Rowe went off to be a Cadet, the idea to talk to myself became more and more tempting. I think I'm turning into one of those freaks.
+***
+# Hero
+## 15th of Ziehen, 777
+Like servants of the One, they descended onto our streets and cleansed them of filth. That is as poetic as I could get with that one. The memory of the events are as grandeur as my attempt at describing them. Members of the Military Police are the pinnacle of our society. Those tasked with the protection of its members. A select few who honed their abilities to inhumane levels, the best of the best. That is who Anastasia Powell and her partner, Lars Bevan are. My brother and I got lucky enough to witness the two in action, as they hunted a shapeshifter who stalked our community unseen. Thinking back, it was a brief exchange, as the monster stood no chance against Anastasia's rapier. Clean, precise cut that I assume must've destroyed multiple vital organs, if the creature was any similar to human anatomy.
+
+For them, it must've been an ordinary task. For Rowe and I it was life altering. Where our parents have made minimal ground with promises of a lavish life, the sight of these warriors gave us all the motivation we lacked. Their image quickly became something we both grasped for, the very thing we missed all along. Fairy tales of legends are all fun and games, stories though they might've been immersive, seeing such excellence first hand isn't comparable. The crowd cheered as both of us stood there, frozen in shock. Took us a while to join the gathering, and stayed there well after they dispersed. That night before going to bed, and I say bed instead of sleep intentionally, as I doubt neither one of us slept a minute, we made our promises. We will join the Military Police when we grow up. We will be the heroes we've seen that day.
+***
